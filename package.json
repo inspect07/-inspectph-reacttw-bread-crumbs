@@ -1,0 +1,47 @@
+{
+  "name": "@inspectph/reacttw-bread-crumbs",
+  "version": "1.0.0",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --dts --format esm,cjs --minify",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "tailwindcss": "^4.1.0"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.8.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.12",
+    "@types/react": "^19.1.12",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.12",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.4"
+  },
+  "author": "Emmanuel Santiago (inspectph)",
+  "description": "A lightweight, customizable React + TailwindCSS Breadcrumbs component for modern web apps.",
+  "keywords": [
+    "react",
+    "breadcrumbs",
+    "tailwindcss",
+    "navigation",
+    "component",
+    "ui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/inspect07/inspectph-reacttw-bread-crumbs"
+  },
+  "license": "MIT"
+}
