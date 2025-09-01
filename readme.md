@@ -1,5 +1,9 @@
 # @inspectph/reacttw-bread-crumbs
 
+![npm version](https://img.shields.io/npm/v/@inspectph/reacttw-bread-crumbs)
+![npm downloads](https://img.shields.io/npm/dm/@inspectph/reacttw-bread-crumbs)
+![License](https://img.shields.io/npm/l/@inspectph/reacttw-bread-crumbs)
+
 A lightweight, customizable **React + TailwindCSS Breadcrumbs** component for clean navigation in your apps.
 
 ---
